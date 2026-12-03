@@ -32,7 +32,7 @@ validates the data, detects anomalies and reports alerts to a dashboard.
 ## Roadmap
 
 - [x] Phase 0: Repository, requirements and toolchain
-- [ ] Phase 1: Minimal end-to-end data flow
+- [x] Phase 1: Minimal end-to-end data flow
 - [ ] Phase 2: Protocol, unit tests and CI
 - [ ] Phase 3: Flight logic and fault injection
 - [ ] Phase 4: Dashboard and latency metrics
